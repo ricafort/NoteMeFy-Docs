@@ -6,7 +6,7 @@ Welcome to the official support documentation for **NoteMeFy**. We are dedicated
 
 If you are experiencing any bugs, crashes, or have general inquiries about your NoteMeFy Pro subscription, please do not hesitate to reach out.
 
-- **Email**: support@ricafort.dev (Replace with your actual support email)
+- **Email**: ricafort@gamil.com
 - **Developer**: Francis Ricafort
 - **Github Issues**: Feel free to log a technical report directly on our [Issue Tracker](https://github.com/ricafort/NoteMeFy/issues).
 
